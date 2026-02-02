@@ -1,0 +1,99 @@
+pytanie;odpowiedz
+Planowanie projektu - Czy obejmuje sklad i strukture osob tworzacych program;TAK
+Planowanie projektu - Czy obejmuje koszty projektu;TAK
+Czy wzorcem strukturalnym jest kompozyt;TAK
+Czy testowanie jednostkowe ogranicza sie do testowania metod klasy;NIE
+Czy wykonuje sie testy integralnosci;TAK
+Diagram przypadkow uzycia jest strukturalny;NIE
+Diagram przypadkow uzycia posiada aktorow;TAK
+Diagram przypadkow uzycia modeluje funkcjonalnosc;TAK
+Model maszyny abstrakcyjnej jest warstwowy;TAK
+Model maszyny abstrakcyjnej ulatwia tworzenie przyrostowe;TAK
+Chain of Responsibility gwarantuje obsluge przez co najmniej jeden obiekt;NIE
+Chain of Responsibility wymienia zmodyfikowane dane;TAK
+Potoki nadaja sie do systemow interaktywnych;NIE
+Potoki stosowane tylko do sekwencyjnych;NIE
+Kontrole sa statyczna metoda V&V;TAK
+Analiza statyczna zawsze wskazuje miejsce bledu;NIE
+Kontrole wykrywaja wiele defektow;TAK
+Kontrole eliminuja testy;NIE
+Kontrole nie okreslaja cech dynamicznych;TAK
+Punkt widzenia: odbiorcy uslug;TAK
+Punkt widzenia: zrodlo lub przeznaczenie danych;TAK
+Abstract Factory zwraca obiekty klas strukturalnie podobnych;NIE
+Abstract Factory ukrywa typy tworzonych obiektow;TAK
+Inzynieria programowania zajmuje sie tylko etapem od specyfikacji do oddania;NIE
+Inzynieria programowania zajmuje sie tylko dostarczeniem programu;NIE
+Inzynieria programowania oznacza tylko program wykonywalny;NIE
+IO definiuje oprogramowanie jako kazda postac zapisu programu;TAK
+Metoda zwinna polega na ciaglym testowaniu;TAK
+Model kaskadowy ulatwia zmiany;NIE
+Model kaskadowy oparty na innych dziedzinach inzynierii;TAK
+Diagram klas jest strukturalny;TAK
+Diagram klas przedstawia zaleznosci;TAK
+Projektowanie ogolne tworzy sie wstepujaco;TAK
+Projektowanie ogolne daje zarys systemu;TAK
+Projektowanie ogolne dostarcza info o architekturze;NIE
+Siec dzialan wyznacza sciezke krytyczna;TAK
+Siec dzialan jest graficzna;TAK
+Model interaktywny: punkt widzenia zewnetrzny;TAK
+Model interaktywny: zwiazany ze zrebem programu;NIE
+Testowanie jest czescia V&V;TAK
+Weryfikacja: produkt spelnia specyfikacje;TAK
+Weryfikacja: produkt zgodny z ustaleniami klienta;NIE
+Proxy zdalny kolejkuje zadania;NIE
+Efektywnosc: klasy grubozarniste;TAK
+Efektywnosc: klasy drobnoziarniste;NIE
+Obserwator przechodzi po obserwatorach i aktualizuje stan;TAK
+Obserwowany dynamicznie dodaje i usuwa obserwatorow;TAK
+Obserwator wizytuje obserwatorow po stan;NIE
+Systemy interaktywne: zewnetrzne punkty widzenia;TAK
+Systemy interaktywne: naturalna strukturalizacja;TAK
+Adapter uniwersalny gdy metody bazowe nieprzesloniete;TAK
+Zlozonosc cykliczna = liczba warunkow;NIE
+Zlozonosc cykliczna moze byc graficzna;TAK
+Zlozonosc cykliczna okresla liczbę sciezek;TAK
+Etnografia: realny sposob pracy;TAK
+Etnografia: kooperacja i swiadomosc pracy innych;TAK
+Testowanie wstepujace jest integracyjne;TAK
+Testowanie wstepujace okresla architekture wczesnie;NIE
+Modele ogolne budowane wstepujaco;TAK
+Model ogolny dostarcza info o architekturze;NIE
+Plan przedsiewziecia obejmuje sklad zespolu;TAK
+Plan przedsiewziecia obejmuje oferte przetargowa;NIE
+Analiza statyczna analizuje przeplyw sterowania;TAK
+Analiza statyczna wskazuje zawsze miejsce usterki;NIE
+Dekorator/adapter taki sam interfejs jak obiekt;NIE
+Dekorator i Proxy: identyczny interfejs;TAK
+Dekorator i Proxy: kontroluja obiekt;NIE
+Dekorator rozszerza funkcje;TAK
+Stan/Strategia: przelaczanie wg kontekstu;TAK
+Strategia minimalizacji zapobiega zagrozeniom;NIE
+Strategia minimalizacji minimalizuje skutki;TAK
+Diagram aktywnosci zawiera aktorow;NIE
+Podsystem dziala niezaleznie;TAK
+Podsystem wspoldziala;TAK
+Podsystem pojedynczy samodzielny;TAK
+Fasada: warstwowe ograniczenie dostepu;NIE
+Fasada: reprezentuje zlozony system;TAK
+Metody formalne wszedzie stosowane;NIE
+Metody formalne oparte na metodach numerycznych;TAK
+Singleton ma globalna instancje;TAK
+Prototyp bez pamieci uproszczony;TAK
+Agregacja calkowita: obiekt jest czescia innego;TAK
+Agregacja calkowita: moze istniec samodzielnie;NIE
+Tworzenie ewolucyjne: badawcze;TAK
+Tworzenie ewolucyjne: z porzuceniem;TAK
+Singleton: jedna instancja;TAK
+Iterator moze modyfikowac kolekcje;TAK
+Static oznacza sie podkresleniem;TAK
+Static oznacza sie pogrubieniem;NIE
+Fasada jest wzorcem strukturalnym;TAK
+Proxy jest wzorcem strukturalnym;TAK
+Prototyp jest wzorcem konstrukcyjnym;TAK
+Plus oznacza private;NIE
+Plus oznacza public;TAK
+Include gdy przypadek wymaga innego;TAK
+Include gdy przypadek jest rozbudowa innego;NIE
+Prototyp wymaga glebokiego kopiowania;TAK
+Iterator formalizuje przechodzenie;TAK
