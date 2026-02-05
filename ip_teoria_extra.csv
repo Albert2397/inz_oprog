@@ -1,0 +1,91 @@
+pytanie;odpowiedz
+Czy wzorzec Command pozwala cofnac ostatnia operacje?;TAK
+Czy wzorzec Command wymaga aby klient znal konkretna implementacje operacji?;NIE
+Czy wzorzec Command pozwala kolejkowac zadania gdy zasoby nie sa dostepne?;TAK
+Czy wzorzec Command uniezaleznia interfejs uzytkownika od logiki operacji?;TAK
+Czy wzorzec State eliminuje koniecznosc stosowania wielu instrukcji warunkowych?;TAK
+Czy wzorzec State umożliwia latwe dodawanie nowych stanow?;TAK
+Czy we wzorcu State mozna aktywowac wiele stanow jednoczesnie?;NIE
+Czy wzorzec Strategy ukrywa implementacje algorytmow przed klientem?;TAK
+Czy wzorzec Strategy pozwala na dynamiczna wymiane algorytmu?;TAK
+Czy wzorzec Strategy jest identyczny w dzialaniu ze wzorcem State?;NIE
+Czy wzorzec Strategy eliminuje koniecznosc stosowania wielu stanow?;NIE
+Czy MVC oddziela logike od prezentacji?;TAK
+Czy MVC jest stosowany w aplikacjach okienkowych?;TAK
+Czy w MVC widok bezposrednio aktualizuje model?;NIE
+Czy w MVC model powiadamia widok o zmianach?;TAK
+Czy MVC jest wzorcem czynnosciowym?;NIE
+Czy adaptacyjne tworzenie oprogramowania skraca czas dostawy kosztem dokumentacji?;TAK
+Czy metody zwinne ograniczaja dokumentacje na rzecz dzialajacego kodu?;TAK
+Czy programowanie ekstremalne zaklada programowanie w parach?;TAK
+Czy programowanie ekstremalne zaklada brak testow?;NIE
+Czy programowanie ekstremalne zaklada ciagle testowanie?;TAK
+Czy model wielokrotnego uzycia eliminuje koniecznosc dostosowywania komponentow?;NIE
+Czy model wielokrotnego uzycia bazuje na gotowych komponentach?;TAK
+Czy w modelu wielokrotnego uzycia zawsze powstaje system zgodny ze specyfikacja?;NIE
+Czy systemy odziedziczone stanowia jedno z glownych wyzwan inzynierii oprogramowania?;TAK
+Czy roznoodrnosc systemow jest jednym z wyzwan inzynierii oprogramowania?;TAK
+Czy termin wdrozenia jest jednym z wyzwan wytwarzania oprogramowania?;TAK
+Czy kontrole pozwalaja wykryc wiele defektow podczas jednej sesji?;TAK
+Czy kontrola moze byc wykonana bez istniejacej specyfikacji?;NIE
+Czy kontroler odpowiada za usuwanie wykrytych defektow?;NIE
+Czy autor dokumentu odpowiada za usuniecie defektow wykrytych podczas kontroli?;TAK
+Czy czytelnik interpretuje dokument podczas kontroli?;TAK
+Czy pisarz zapisuje wyniki kontroli?;TAK
+Czy przewodniczacy kontroluje przebieg kontroli?;TAK
+Czy narzedzia automatycznej analizy statycznej sprawdzaja przeplyw sterowania?;TAK
+Czy narzedzia automatycznej analizy statycznej zawsze pokazuja miejsce bledu?;NIE
+Czy zlozonosc cyklomatyczna okresla liczbe niezaleznych sciezek?;TAK
+Czy zlozonosc cyklomatyczna jest rowna liczbie instrukcji warunkowych?;NIE
+Czy etnografia opiera sie na obserwacji rzeczywistej pracy uzytkownikow?;TAK
+Czy etnografia ignoruje kooperacje miedzy pracownikami?;NIE
+Czy diagram aktywnosci przedstawia kolejnosc czynnosci?;TAK
+Czy diagram aktywnosci przedstawia strukture klas?;NIE
+Czy diagram klas przedstawia relacje i powiazania?;TAK
+Czy diagram klas przedstawia kolejnosc zdarzen?;NIE
+Czy diagram przypadkow uzycia pozwala okreslic funkcjonalnosc systemu?;TAK
+Czy przypadek uzycia zawsze zawiera aktora?;TAK
+Czy include oznacza ze przypadek uzycia wymaga innego przypadku?;TAK
+Czy extend oznacza obowiazkowe rozszerzenie przypadku uzycia?;NIE
+Czy podsystem moze dzialac niezaleznie?;TAK
+Czy podsystem nie moze wspoldzialac z innymi?;NIE
+Czy kazdy podsystem moze byc traktowany jako system?;TAK
+Czy funkcje podsystemow moga wspoldzialac?;TAK
+Czy fasada ukrywa zlozonosc systemu?;TAK
+Czy fasada ogranicza warstwowo dostep?;NIE
+Czy proxy moze reprezentowac inny obiekt?;TAK
+Czy proxy zawsze kolejkuje zadania?;NIE
+Czy dekorator rozszerza funkcjonalnosc obiektu?;TAK
+Czy dekorator i proxy maja zawsze identyczne interfejsy?;TAK
+Czy adapter dostosowuje interfejs jednej klasy do innej?;TAK
+Czy adapter wymaga zmiany kodu klasy adaptowanej?;NIE
+Czy singleton pozwala utworzyc wiele instancji?;NIE
+Czy singleton zapewnia jedna globalna instancje?;TAK
+Czy prototyp wymaga glebokiego kopiowania przy zlozonych obiektach?;TAK
+Czy prototyp jest wzorcem strukturalnym?;NIE
+Czy budowniczy jest wzorcem konstrukcyjnym?;TAK
+Czy fabryka abstrakcyjna ukrywa implementacje obiektow?;TAK
+Czy metode fabrykujaca zalicza sie do wzorcow konstrukcyjnych?;TAK
+Czy lańcuch zobowiazan gwarantuje obsluge zadania przez co najmniej jeden obiekt?;NIE
+Czy lańcuch zobowiazan przekazuje zadanie dalej gdy obiekt nie moze go obsluzyc?;TAK
+Czy potoki nadaja sie do systemow interaktywnych?;NIE
+Czy potoki nadaja sie do systemow sekwencyjnych?;TAK
+Czy testowanie jest czescia V&V?;TAK
+Czy weryfikacja oznacza sprawdzanie zgodnosci ze specyfikacja?;TAK
+Czy zatwierdzenie oznacza zgodnosc z oczekiwaniami klienta?;TAK
+Czy modele ogolne powstaja metoda wstepujaca?;TAK
+Czy modele ogolne zawieraja szczegolowa architekture?;NIE
+Czy projektowanie ogolne tworzy sie wstepujaco?;TAK
+Czy projektowanie ogolne dostarcza architekture szczegolowa?;NIE
+Czy projektowanie ogolne przedstawia zarys systemu?;TAK
+Czy siec dzialan pozwala okreslic sciezke krytyczna?;TAK
+Czy siec dzialan nie jest schematem graficznym?;NIE
+Czy model interaktywny ma punkt widzenia zewnetrzny?;TAK
+Czy model interaktywny jest zwiazany ze zrebem programu?;NIE
+Czy proces kontroli wymaga aktualnego kodu?;TAK
+Czy kontrola moze byc wykonywana na kodzie niekompletnym?;NIE
+Czy w testowaniu zwykle wykrywa sie jeden defekt podczas sesji?;TAK
+Czy kontrola zawsze wykrywa tylko jeden blad?;NIE
+Czy biblioteki wielokrotnego uzycia zmniejszaja koszt tworzenia systemu?;TAK
+Czy biblioteki wielokrotnego uzycia zawsze idealnie odpowiadaja wymaganiom?;NIE
+Czy projektowanie ekstremalne redukuje dokumentacje?;TAK
