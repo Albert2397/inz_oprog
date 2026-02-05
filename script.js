@@ -5,15 +5,20 @@ let answered = false;
 let correctCount = 0;
 let totalCount = 0;
 
-async function loadCards() {
+let currentCsv = null;
+
+// ------------------ ŁADOWANIE KART ------------------
+
+async function loadCards(csvFile) {
+    currentCsv = csvFile;
+    updateCurrentCsvLabel();
+
     try {
-        const resp = await fetch('master_questions.csv');
+        const resp = await fetch(csvFile);
         const text = await resp.text();
 
         const lines = text.split('\n').map(l => l.trim()).filter(l => l.length > 0);
-
-        // zakladamy naglowek: pytanie;odpowiedz
-        const dataLines = lines.slice(1);
+        const dataLines = lines.slice(1); // pomijamy naglowek
 
         cards = dataLines.map(line => {
             const parts = line.split(';');
@@ -37,7 +42,8 @@ async function loadCards() {
         updateScore();
     } catch (e) {
         console.error(e);
-        document.getElementById('card-content').textContent = 'Blad podczas wczytywania master_questions.csv';
+        document.getElementById('card-content').textContent =
+            'Blad podczas wczytywania ' + csvFile;
         document.getElementById('counter').textContent = '';
     }
 }
@@ -49,6 +55,8 @@ function shuffleCards() {
     }
 }
 
+// ------------------ WYSWIETLANIE ------------------
+
 function renderCard() {
     if (cards.length === 0) return;
 
@@ -59,12 +67,10 @@ function renderCard() {
     contentEl.textContent = card.pytanie;
     counterEl.textContent = `Pytanie ${currentIndex + 1} / ${cards.length}`;
 
-    // reset przyciskow TAK/NIE
     const btnTak = document.getElementById('btnTak');
     const btnNie = document.getElementById('btnNie');
     btnTak.classList.remove('correct', 'incorrect');
     btnNie.classList.remove('correct', 'incorrect');
-
     btnTak.disabled = false;
     btnNie.disabled = false;
 
@@ -77,38 +83,42 @@ function updateScore() {
     scoreEl.textContent = `Poprawne: ${correctCount} / ${totalCount} (${percent}%)`;
 }
 
+function updateCurrentCsvLabel() {
+    const el = document.getElementById('currentCsvLabel');
+    if (!el) return;
+    el.textContent = currentCsv || 'brak';
+}
+
+// ------------------ LOGIKA ODPOWIEDZI ------------------
+
 function handleAnswer(choice) {
     if (cards.length === 0) return;
-    if (answered) return; // zeby nie klikac kilka razy
+    if (answered) return;
 
     const card = cards[currentIndex];
-    const correct = card.odpowiedz; // 'TAK' lub 'NIE'
+    const correct = card.odpowiedz;
 
     const btnTak = document.getElementById('btnTak');
     const btnNie = document.getElementById('btnNie');
 
-    // zliczanie wyniku
     totalCount++;
     if (choice === correct) {
         correctCount++;
     }
 
-    // blokujemy przyciski na ta kartke
     btnTak.disabled = true;
     btnNie.disabled = true;
     answered = true;
 
-    // kolorujemy
+    // podswietlenie poprawnej
     if (correct === 'TAK') {
         btnTak.classList.add('correct');
-        btnNie.classList.remove('correct', 'incorrect');
     } else {
         btnNie.classList.add('correct');
-        btnTak.classList.remove('correct', 'incorrect');
     }
 
+    // jesli bledna – kliknieta na czerwono
     if (choice !== correct) {
-        // zla odpowiedz -> klikniety na czerwono
         if (choice === 'TAK') {
             btnTak.classList.add('incorrect');
         } else {
@@ -131,6 +141,54 @@ function resetScore() {
     updateScore();
 }
 
+// ------------------ WYBÓR ZESTAWU ------------------
+
+function showDatasetSelect() {
+    const box = document.getElementById('dataset-select');
+    if (!box) return;
+    box.classList.remove('hidden');
+}
+
+function hideDatasetSelect() {
+    const box = document.getElementById('dataset-select');
+    if (!box) return;
+    box.classList.add('hidden');
+}
+
+function initDatasetSelect() {
+    const saved = localStorage.getItem('selectedCsv');
+    if (saved) {
+        // mamy zapisany wybor – ladujemy od razu
+        loadCards(saved);
+    } else {
+        // pierwszy raz – pokaz panel wyboru
+        showDatasetSelect();
+    }
+
+    const container = document.getElementById('dataset-select');
+    if (container) {
+        container.addEventListener('click', (e) => {
+            const btn = e.target.closest('button[data-csv]');
+            if (!btn) return;
+            const csv = btn.getAttribute('data-csv');
+            localStorage.setItem('selectedCsv', csv);
+            hideDatasetSelect();
+            loadCards(csv);
+        });
+    }
+
+    const changeBtn = document.getElementById('changeSetBtn');
+    if (changeBtn) {
+        changeBtn.addEventListener('click', () => {
+            // pozwalamy zmienic zestaw
+            localStorage.removeItem('selectedCsv');
+            showDatasetSelect();
+        });
+    }
+}
+
+// ------------------ INIT ------------------
+
 document.addEventListener('DOMContentLoaded', () => {
     document.getElementById('btnTak').addEventListener('click', () => handleAnswer('TAK'));
     document.getElementById('btnNie').addEventListener('click', () => handleAnswer('NIE'));
@@ -142,5 +200,5 @@ document.addEventListener('DOMContentLoaded', () => {
     });
     document.getElementById('resetBtn').addEventListener('click', resetScore);
 
-    loadCards();
+    initDatasetSelect();
 });

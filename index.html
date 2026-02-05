@@ -1,44 +1,58 @@
 <!DOCTYPE html>
 <html lang="pl">
+
 <head>
     <meta charset="UTF-8">
     <title>Test – Inzynieria Oprogramowania</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
-<div class="app">
-    <h1>Test – Inzynieria Oprogramowania</h1>
 
-    <div id="card" class="card">
-        <div id="card-content" class="card-content">
-            Wczytywanie pytan...
+<body>
+    <div class="app">
+        <h1>Test – Inzynieria Oprogramowania (TAK / NIE)</h1>
+
+        <!-- Panel wyboru talii -->
+        <div id="dataset-select" class="dataset-select hidden">
+            <p>Wybierz zestaw pytan:</p>
+            <div class="dataset-buttons">
+                <button data-csv="master_questions.csv">Master (zde-duplikowany)</button>
+                <button data-csv="ip_pytania.csv">IP – pytania z pdf</button>
+            </div>
+        </div>
+
+        <div id="card" class="card">
+            <div id="card-content" class="card-content">
+                Wczytywanie pytan...
+            </div>
+        </div>
+
+        <div class="answers">
+            <button id="btnTak" class="answer-btn">TAK</button>
+            <button id="btnNie" class="answer-btn">NIE</button>
+        </div>
+
+        <div class="controls">
+            <button id="nextBtn">Nastepne pytanie ▶</button>
+            <button id="shuffleBtn">🔀 Shuffle talii</button>
+            <button id="resetBtn">Reset wyniku</button>
+            <button id="changeSetBtn">Zmien zestaw</button>
+        </div>
+
+        <div id="counter" class="counter">
+            Pytanie 0 / 0
+        </div>
+
+        <div id="score" class="score">
+            Poprawne: 0 / 0 (0%)
+        </div>
+
+        <div class="footer">
+            Biezacy plik: <code id="currentCsvLabel">brak</code>
         </div>
     </div>
 
-    <div class="answers">
-        <button id="btnTak" class="answer-btn">TAK</button>
-        <button id="btnNie" class="answer-btn">NIE</button>
-    </div>
+    <script src="script.js"></script>
 
-    <div class="controls">
-        <button id="nextBtn">Nastepne pytanie ▶</button>
-        <button id="shuffleBtn">🔀 Shuffle talii</button>
-        <button id="resetBtn">Reset wyniku</button>
-    </div>
-
-    <div id="counter" class="counter">
-        Pytanie 0 / 0
-    </div>
-
-    <div id="score" class="score">
-        Poprawne: 0 / 0 (0%)
-    </div>
-
-    <div class="footer">
-        Dane z: <code>master_questions.csv</code> – odpowiedzi: TAK / NIE
-    </div>
-</div>
-
-<script src="script.js"></script>
 </body>
+
 </html>

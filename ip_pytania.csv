@@ -1,0 +1,86 @@
+pytanie;odpowiedz
+Planowanie projektu - Czy obejmuje sklad i strukture osob tworzacych program;TAK
+Planowanie projektu - Czy obejmuje koszty projektu;TAK
+Czy wzorcem strukturalnym jest kompozyt;TAK
+Czy przy testowaniu programow obiektowych testowanie jednostkowe ogranicza sie do testowanie metod klasy;NIE
+Czy przy testowaniu programow obiektowych wykonuje sie testy integralnosci;TAK
+Diagram przypadkow uzycia jest strukturalny;NIE
+Diagram przypadkow uzycia posiada aktorow;TAK
+Diagram przypadkow uzycia umozliwia zamodelowanie funkcjonalnosci systemu;TAK
+Model maszyny abstrakcyjnej jest to model warstwowy;TAK
+Model maszyny abstrakcyjnej ulatwia przyrostowe tworzenie oprogramowania;TAK
+Chain of Responsibility czy zagwarantowana jest obsluga zapytania przez co najmniej jeden obiekt;NIE
+Chain of Responsibility cos z wymiana zmodyfikowanych danych pomiedzy obiektami;TAK
+Potoki nadaja sie do systemow interaktywnych;NIE
+Potoki moga byc stosowane tylko do systemow sekwencyjnych;NIE
+Kontrole sa metodami statycznymi V&V;TAK
+Automatyczna analiza statyczna zawsze wskazuje dokladne miejsce usterki;NIE
+Kontrole pozwalaja wykryc wiele defektow podczas jednej sesji;TAK
+Kontrole calkowicie eliminuja koniecznosc przeprowadzenia testow;NIE
+Kontrole nie pozwalaja okreslic cech dynamicznych testowanego programu;TAK
+Punktem widzenia moga byc odbiorcy uslug;TAK
+Punktem widzenia moga byc zrodlo lub przeznaczenie danych;TAK
+Czy Abstract Factory zwraca obiekty klas strukturalnie podobnych;NIE
+Czy Abstract Factory ukrywa typy tworzonych klas przed klientem;TAK
+Czy inzynieria programowania zajmuje sie wylacznie etapem od zakonczenia tworzenia specyfikacji do oddania programu klientowi;NIE
+Czy inzynieria programowania zajmuje sie tylko dostarczeniem programu;NIE
+Czy inzynieria programowania oznacza tylko program wykonywalny;NIE
+Czy inzynieria programowania definiuje oprogramowanie jako kazda postac zapisu programu komputerowego;TAK
+Czy metoda zwinna jest programowaniem ekstremalnym i polega na ciaglym testowaniu;TAK
+Model kaskadowy pozwala latwo i malym nakladem pracy wprowadzic do projektu zmiany;NIE
+Model kaskadowy jest oparty na doswiadczeniu z innych dziedzin inzynierii;TAK
+Diagram klas jest strukturalny;TAK
+Diagram klas przedstawia zaleznosci miedzy klasami;TAK
+Projektowanie ogolne tworzy sie wstepujaco;TAK
+Projektowanie ogolne pozwala przedstawic projektantom zarys systemu;TAK
+Projektowanie ogolne dostarcza informacji o ogolnej architekturze systemu;NIE
+Siec dzialan pozwala wyznaczyc sciezke krytyczna;TAK
+Siec dzialan jest graficznym schematem;TAK
+Model interaktywny ma punkt widzenia zewnetrzny;TAK
+Model interaktywny jest zwiazany ze zrebem programu;NIE
+Testowanie oprogramowania jest czescia V&V;TAK
+Weryfikacja to sprawdzenie czy produkt spelnia specyfikacje;TAK
+Weryfikacja to sprawdzenie czy produkt jest budowany wedlug ustalen klienta;NIE
+Czy posrednik Proxy zdalny kolejkuje zadania;NIE
+Efektywnosc osiaga sie przez malo grubozarnistych klas;TAK
+Efektywnosc osiaga sie przez duzo drobnoziarnistych klas;NIE
+Wzorzec Obserwator przechodzi przez obserwatorow i uaktualnia ich stan;TAK
+Wzorzec Obserwator pozwala obserwowanemu dynamicznie dodawac i usuwac obserwatorow;TAK
+Wzorzec Obserwator wizytuje obserwatorow w celu pobrania aktualnego stanu obiektu obserwowanego;NIE
+W systemach interaktywnych najlepiej stosowac zewnetrzne punkty widzenia;TAK
+W systemach interaktywnych zewnetrzne punkty widzenia stanowia naturalny sposob strukturalizacji procesu;TAK
+Adapter jest uniwersalny jezeli metody klasy bazowej sa nieprzesloniete;TAK
+Zlozonosc cyklomatyczna jest rowna liczbie instrukcji warunkowych;NIE
+Zlozonosc cyklomatyczna moze byc zamodelowana graficznie;TAK
+Zlozonosc cyklomatyczna pozwala okreslic liczbe niezaleznych sciezek wykonania;TAK
+Etnografia dotyczy wymagan wynikajacych z rzeczywistego sposobu pracy osob a nie tylko formalnych procesow;TAK
+Etnografia dotyczy wymagan wynikajacych z kooperacji i swiadomosci czynnosci innych osob;TAK
+Testowanie wstepujace jest typem testowania integracyjnego;TAK
+Testowanie wstepujace umozliwia okreslenie projektu architektonicznego we wczesnej fazie;NIE
+Modele ogolne budowane metoda wstepujaca obejmuja zasadnicze charakterystyki rzeczywistych systemow;TAK
+Model ogolny dostarcza informacji o ogolnej architekturze systemu;NIE
+Plan przedsiewziecia moze obejmowac sklad i strukture zespolu wytwarzajacego oprogramowanie;TAK
+Plan przedsiewziecia moze obejmowac sposob opracowania oferty przetargowej;NIE
+Narzedia automatycznej analizy statycznej przeprowadzaja analize przeplywu sterowania w programie;TAK
+Narzedia automatycznej analizy statycznej zawsze wskazuja dokladne miejsce usterki w kodzie;NIE
+Wzorzec Obserwator wizytuje obserwatorow w celu pobrania aktualnego stanu obiektu obserwowanego;NIE
+Wzorzec Obserwator umozliwia obserwowanemu dynamiczne dolaczanie i odlaczanie obserwatorow;TAK
+Wzorzec Obserwator weryfikuje obserwatorow;NIE
+Dekorator lub Adapter maja taki sam interfejs jak obiekt tworzony;NIE
+Dekorator i Proxy maja identyczne interfejsy jak obiekt obudowywany;TAK
+Dekorator i Proxy kontroluja obudowywany obiekt;NIE
+Dekorator rozszerza funkcje klasy bazowej;TAK
+Stan i Strategia pozwalaja na przelaczanie w zaleznosci od kontekstu lub autorytatywne przelaczanie;TAK
+Strategia i Stan umozliwiaja dokonywanie wyboru algorytmu lub stanu albo moze byc on determinowany automatycznie w klasie kontekstu;TAK
+Strategia minimalizacji przy zarzadzaniu zagrozeniami zapobiega wystapieniu zagrozen;NIE
+Strategia minimalizacji przy zarzadzaniu zagrozeniami minimalizuje skutki zagrozen;TAK
+Diagram klas jest diagramem sekwencyjnym;NIE
+Diagram klas jest diagramem struktur opisujacym powiazania;TAK
+Na diagramie aktywnosci mozna zamodelowac udzial uzytkownikow;NIE
+Podsystem moze dzialac niezaleznie;TAK
+Podsystem moze wspoldzialac z innymi podsystemami;TAK
+Pojedynczy podsystem moze byc traktowany jako samodzielny system;TAK
+Funkcje roznych podsystemow moga dzialac wspolnie;TAK
+Fasada realizuje warstwowe ograniczenie dostepu;NIE
+Diagram aktywnosci zawiera aktorow;NIE
+Fasada reprezentuje zlozony system;TAK
